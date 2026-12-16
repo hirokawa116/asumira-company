@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ASUMIRAカンパニー｜建設サポート・出張整体・Web動画制作</title>
+  <meta name="description" content="現場の力から、体のケア、デジタルの発信まで。暮らしと仕事を支えるパートナー、ASUMIRAカンパニー（代表 kawa）の公式事業案内ページです。" />
+  <meta property="og:title" content="ASUMIRAカンパニー｜公式事業案内" />
+  <meta property="og:description" content="建設サポート・出張整体ほぐし・Web/デザイン/動画制作。明日と未来を支えるパートナー。" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0B1220" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-navy: #0B1220;
+      --bg-navy-elevated: #131E33;
+      --bg-paper: #F5F2EB;
+      --bg-paper-subtle: #EAE5DA;
+      --text-light: #F4F1EA;
+      --text-muted-light: #B8C2D1;
+      --text-dark: #141E2E;
+      --text-muted-dark: #4A5568;
+      --accent-gold: #D2B06C;
+      --accent-gold-bright: #F0D99E;
+      --accent-gold-deep: #A6823F;
+      --border-light: rgba(244, 241, 234, 0.14);
+      --border-dark: rgba(20, 30, 46, 0.12);
+      --font-serif: "Shippori Mincho", "Yu Mincho", serif;
+      --font-sans: "Zen Kaku Gothic New", "Yu Gothic", sans-serif;
+      --text-heading: 1.5rem;
+      --text-body: 0.9375rem;
+      --text-sm: 0.8125rem;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-navy);
+      color: var(--text-light);
+      font-family: var(--font-sans);
+      font-size: var(--text-body);
+      line-height: 1.8;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      padding: 16px 24px;
+      transition: background-color 220ms var(--ease-out), border-color 220ms var(--ease-out), backdrop-filter 220ms var(--ease-out);
+      border-bottom: 1px solid transparent;
+    }
+
+    .site-header.scrolled {
+      background-color: rgba(11, 18, 32, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom-color: var(--border-light);
+    }
+
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-wordmark {
+      font-family: var(--font-serif);
+      font-size: 1.125rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--text-light);
+      white-space: nowrap;
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 28px;
+      font-size: var(--text-sm);
+      color: var(--text-muted-light);
+    }
+
+    .header-nav a {
+      transition: color 180ms var(--ease-out);
+    }
+
+    .header-nav a:hover {
+      color: var(--accent-gold-bright);
+    }
+
+    .qr-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(210, 176, 108, 0.55);
+      background-color: rgba(11, 18, 32, 0.55);
+      color: var(--accent-gold-bright);
+      font-family: var(--font-sans);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+    }
+
+    .qr-trigger:hover {
+      background-color: rgba(210, 176, 108, 0.16);
+      border-color: var(--accent-gold-bright);
+    }
+
+    @media (min-width: 768px) {
+      .header-nav {
+        display: flex;
+      }
+    }
+
+    /* Full-bleed Hero */
+    .hero {
+      position: relative;
+      min-height: 100dvh;
+      display: flex;
+      align-items: flex-end;
+      padding: 112px 24px 64px;
+      overflow: hidden;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      background: url("images/hero_asumira.jpg") center center / cover no-repeat;
+      transform: scale(1.02);
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(11, 18, 32, 0.52) 0%,
+        rgba(11, 18, 32, 0.28) 38%,
+        rgba(11, 18, 32, 0.84) 74%,
+        rgba(11, 18, 32, 0.99) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-emblem {
+      width: 88px;
+      height: auto;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 5.8vw, 3.8rem);
+      font-weight: 600;
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+      color: var(--text-light);
+      margin-bottom: 20px;
+    }
+
+    .hero-sub {
+      max-width: 34rem;
+      font-size: var(--text-body);
+      color: var(--text-muted-light);
+      margin-bottom: 32px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 32px;
+      border-radius: 4px;
+      background-color: var(--accent-gold);
+      color: var(--bg-navy);
+      font-family: var(--font-sans);
+      font-size: var(--text-body);
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-gold-bright);
+      transform: translateY(-1px);
+    }
+
+    /* Section base */
+    .section-dark {
+      background-color: var(--bg-navy);
+      color: var(--text-light);
+      padding: 88px 0;
+    }
+
+    .section-paper {
+      background-color: var(--bg-paper);
+      color: var(--text-dark);
+      padding: 88px 0;
+    }
+
+    .section-heading {
+      font-family: var(--font-serif);
+      font-size: var(--text-heading);
+      font-weight: 600;
+      line-height: 1.4;
+      margin-bottom: 16px;
+    }
+
+    .section-intro {
+      max-width: 60ch;
+      margin-bottom: 40px;
+    }
+
+    .section-dark .section-intro {
+      color: var(--text-muted-light);
+    }
+
+    .section-paper .section-intro {
+      color: var(--text-muted-dark);
+    }
+
+    /* Services Interactive Tabs */
+    .service-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      border: 1px solid var(--border-dark);
+      border-radius: 6px;
+      background-color: var(--bg-paper-subtle);
+      padding: 4px;
+      gap: 4px;
+      margin-bottom: 36px;
+    }
+
+    .service-tab {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-muted-dark);
+      font-family: var(--font-sans);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .service-tab[aria-selected="true"] {
+      background-color: var(--bg-navy);
+      color: var(--accent-gold-bright);
+    }
+
+    .service-stage {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    @media (min-width: 768px) {
+      .service-stage {
+        grid-template-columns: 1.15fr 1fr;
+        gap: 48px;
+      }
+    }
+
+    .service-photo-wrap {
+      overflow: hidden;
+      border-radius: 6px;
+      aspect-ratio: 3 / 2;
+      background-color: var(--bg-navy);
+    }
+
+    .service-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 220ms var(--ease-out);
+    }
+
+    .service-title {
+      font-family: var(--font-serif);
+      font-size: var(--text-heading);
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 14px;
+    }
+
+    .service-desc {
+      color: var(--text-muted-dark);
+      margin-bottom: 20px;
+      max-width: 58ch;
+    }
+
+    .service-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 24px;
+      color: var(--text-dark);
+    }
+
+    .service-points li {
+      position: relative;
+      padding-left: 18px;
+    }
+
+    .service-points li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.68em;
+      width: 8px;
+      height: 1px;
+      background-color: var(--accent-gold-deep);
+    }
+
+    .service-extra-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--bg-navy);
+      font-weight: 700;
+      border-bottom: 1px solid var(--accent-gold-deep);
+      padding-bottom: 2px;
+      transition: color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+    }
+
+    .service-extra-link:hover {
+      color: var(--accent-gold-deep);
+    }
+
+    /* Quick 3-pillar summary strip */
+    .pillars-overview {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      padding-top: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .pillars-overview {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+      }
+    }
+
+    .pillar-summary h3 {
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+
+    .pillar-summary p {
+      font-size: var(--text-body);
+      color: var(--text-muted-dark);
+    }
+
+    /* Works & Activities */
+    .works-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--border-light);
+    }
+
+    @media (min-width: 768px) {
+      .works-list {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 48px;
+      }
+    }
+
+    .work-item {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border-light);
+      transition: border-color 180ms var(--ease-out);
+    }
+
+    .work-item:hover {
+      border-bottom-color: var(--accent-gold);
+    }
+
+    .work-meta {
+      font-size: var(--text-sm);
+      color: var(--accent-gold);
+      margin-bottom: 6px;
+    }
+
+    .work-item h3 {
+      font-family: var(--font-serif);
+      font-size: var(--text-body);
+      font-weight: 700;
+      color: var(--text-light);
+      margin-bottom: 8px;
+    }
+
+    .work-item p {
+      color: var(--text-muted-light);
+      margin-bottom: 14px;
+    }
+
+    .work-arrow {
+      font-size: var(--text-sm);
+      color: var(--accent-gold-bright);
+      font-weight: 500;
+    }
+
+    /* Profile */
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    @media (min-width: 768px) {
+      .profile-grid {
+        grid-template-columns: 1fr 1.35fr;
+        gap: 56px;
+      }
+    }
+
+    .profile-brand-panel {
+      background-color: var(--bg-navy);
+      color: var(--text-light);
+      padding: 36px 28px;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+    }
+
+    .profile-brand-panel svg {
+      width: 140px;
+      height: auto;
+    }
+
+    .profile-brand-note {
+      font-size: var(--text-sm);
+      color: var(--text-muted-light);
+      max-width: 28ch;
+    }
+
+    .profile-copy p {
+      color: var(--text-muted-dark);
+      margin-bottom: 18px;
+      max-width: 58ch;
+    }
+
+    .profile-details {
+      border-top: 1px solid var(--border-dark);
+      margin-top: 24px;
+      padding-top: 20px;
+      display: grid;
+      grid-template-columns: 100px 1fr;
+      row-gap: 10px;
+      column-gap: 16px;
+      font-size: var(--text-body);
+    }
+
+    .profile-details dt {
+      color: var(--text-muted-dark);
+      font-weight: 500;
+    }
+
+    .profile-details dd {
+      color: var(--text-dark);
+      font-weight: 500;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .contact-grid {
+        grid-template-columns: 1fr 1.15fr;
+        gap: 56px;
+      }
+    }
+
+    .contact-box {
+      background-color: var(--bg-navy-elevated);
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      padding: 28px;
+    }
+
+    .field-group {
+      margin-bottom: 20px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: var(--text-sm);
+      color: var(--text-muted-light);
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+
+    .field-select,
+    .field-textarea {
+      width: 100%;
+      background-color: var(--bg-navy);
+      color: var(--text-light);
+      border: 1px solid var(--border-light);
+      border-radius: 4px;
+      padding: 12px 14px;
+      font-family: var(--font-sans);
+      font-size: var(--text-body);
+      transition: border-color 180ms var(--ease-out);
+    }
+
+    .field-select:focus,
+    .field-textarea:focus {
+      outline: none;
+      border-color: var(--accent-gold);
+    }
+
+    .field-textarea {
+      min-height: 112px;
+      resize: vertical;
+    }
+
+    .direct-links {
+      margin-top: 24px;
+      border-top: 1px solid var(--border-light);
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: var(--text-body);
+    }
+
+    .direct-link-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      color: var(--text-muted-light);
+    }
+
+    .direct-link-row a,
+    .direct-link-row button {
+      color: var(--accent-gold-bright);
+      background: none;
+      border: none;
+      font-family: var(--font-sans);
+      font-size: var(--text-body);
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #070C16;
+      color: var(--text-muted-light);
+      padding: 40px 24px 104px;
+      border-top: 1px solid var(--border-light);
+      text-align: center;
+      font-size: var(--text-sm);
+    }
+
+    @media (min-width: 768px) {
+      .site-footer {
+        padding-bottom: 48px;
+      }
+    }
+
+    /* Mobile Fixed Action Bar */
+    .mobile-dock {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      background-color: rgba(11, 18, 32, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border-light);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 768px) {
+      .mobile-dock {
+        display: none;
+      }
+    }
+
+    .dock-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 12px;
+      border-radius: 4px;
+      font-family: var(--font-sans);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid var(--border-light);
+      background-color: var(--bg-navy-elevated);
+      color: var(--text-light);
+    }
+
+    .dock-btn-primary {
+      background-color: var(--accent-gold);
+      color: var(--bg-navy);
+      border-color: var(--accent-gold);
+    }
+
+    /* QR Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background-color: rgba(7, 12, 22, 0.82);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms var(--ease-out);
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 360px;
+      background-color: var(--bg-navy-elevated);
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .modal-card h2 {
+      font-family: var(--font-serif);
+      font-size: var(--text-heading);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .modal-card p {
+      font-size: var(--text-sm);
+      color: var(--text-muted-light);
+      margin-bottom: 20px;
+    }
+
+    .qr-frame {
+      background-color: #FFFFFF;
+      padding: 16px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-bottom: 18px;
+    }
+
+    .qr-frame img {
+      width: 200px;
+      height: 200px;
+    }
+
+    .modal-close {
+      width: 100%;
+      padding: 11px;
+      border-radius: 4px;
+      border: 1px solid var(--border-light);
+      background-color: transparent;
+      color: var(--text-light);
+      font-family: var(--font-sans);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-link" aria-label="ASUMIRAカンパニー トップへ">
+        <svg width="28" height="28" viewBox="0 0 240 210" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="navGold" x1="20" y1="10" x2="220" y2="200" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F0D99E"/>
+              <stop offset="50%" stop-color="#D2B06C"/>
+              <stop offset="100%" stop-color="#A6823F"/>
+            </linearGradient>
+          </defs>
+          <polygon points="120,10 218,105 120,200 22,105" stroke="url(#navGold)" stroke-width="5" fill="none"/>
+          <path d="M68 132 L96 74 L120 124 L144 74 L172 132" stroke="#F4F1EA" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+          <line x1="80" y1="112" x2="104" y2="112" stroke="url(#navGold)" stroke-width="5"/>
+          <path d="M120 34 L123 41 L130 44 L123 47 L120 54 L117 47 L110 44 L117 41 Z" fill="#EAD096"/>
+        </svg>
+        <span class="brand-wordmark">ASUMIRA</span>
+      </a>
+
+      <nav class="header-nav" aria-label="ページ内ナビゲーション">
+        <a href="#services">事業内容</a>
+        <a href="#works">実績と活動</a>
+        <a href="#profile">代表について</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+
+      <button type="button" class="qr-trigger" id="openQrBtn">QRを表示</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media" role="img" aria-label="夜明けの静かな日本の山並みと海沿いの風景"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-content">
+        <svg class="hero-emblem" viewBox="0 0 240 210" fill="none" aria-label="ASUMIRAカンパニー 公式ロゴ">
+          <defs>
+            <linearGradient id="heroGold" x1="20" y1="10" x2="220" y2="200" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F0D99E"/>
+              <stop offset="50%" stop-color="#D2B06C"/>
+              <stop offset="100%" stop-color="#A6823F"/>
+            </linearGradient>
+          </defs>
+          <polygon points="120,10 218,105 120,200 22,105" stroke="url(#heroGold)" stroke-width="2.6" fill="none"/>
+          <polygon points="120,20 208,105 120,190 32,105" stroke="rgba(244,241,234,0.28)" stroke-width="1.1" fill="none"/>
+          <path d="M68 132 L96 74 L120 124 L144 74 L172 132" stroke="#F4F1EA" stroke-width="4.6" stroke-linecap="square" stroke-linejoin="miter"/>
+          <line x1="80" y1="112" x2="104" y2="112" stroke="url(#heroGold)" stroke-width="2.8"/>
+          <path d="M120 34 L123 41 L130 44 L123 47 L120 54 L117 47 L110 44 L117 41 Z" fill="#EAD096"/>
+        </svg>
+
+        <h1>現場の力から、体のケア、デジタルの発信まで。</h1>
+        <p class="hero-sub">明日と未来を支える、暮らしと仕事のパートナー。ASUMIRAカンパニーの公式案内ページです。</p>
+        <a href="#services" class="btn-primary">3つの事業を見る</a>
+      </div>
+    </section>
+
+    <section class="section-paper" id="services">
+      <div class="container">
+        <h2 class="section-heading">暮らしと仕事を支える3つの事業</h2>
+        <p class="section-intro">建設現場の実務、施術歴12年のボディケア、そしてAIを活用したWeb・動画制作。実体験に根ざした3つの領域で、お困りごとに柔軟にお応えします。</p>
+
+        <div class="service-tabs" role="tablist" aria-label="事業領域の切り替え">
+          <button type="button" class="service-tab" role="tab" aria-selected="true" data-service="construction">建設サポート</button>
+          <button type="button" class="service-tab" role="tab" aria-selected="false" data-service="bodycare">出張整体ほぐし</button>
+          <button type="button" class="service-tab" role="tab" aria-selected="false" data-service="creative">Web・デザイン・動画</button>
+        </div>
+
+        <div class="service-stage" id="serviceStage" role="tabpanel">
+          <div class="service-photo-wrap">
+            <img id="serviceImg" src="images/service_construction.jpg" alt="整頓された建築現場と木材・工具" />
+          </div>
+          <div>
+            <h3 class="service-title" id="serviceTitle">現場をスムーズに回す、誠実な建設サポート</h3>
+            <p class="service-desc" id="serviceDesc">手元作業や雑工を中心に、現場の段取り・資材運搬・片付け・各種補助作業まで幅広く対応します。職人さんが本来の作業に集中できる環境づくりを大切にしています。</p>
+            <ul class="service-points" id="servicePoints">
+              <li>手元作業・資材搬入・清掃・片付けなど現場補助全般</li>
+              <li>50代ならではの先読みする段取り力と安全な現場対応</li>
+              <li>スポットのご依頼から継続的な現場サポートまで相談可能</li>
+            </ul>
+            <a href="#contact" class="service-extra-link" id="serviceAction">この事業について相談する</a>
+          </div>
+        </div>
+
+        <div class="pillars-overview">
+          <div class="pillar-summary">
+            <h3>建設サポート事業</h3>
+            <p>現場の段取り、手元作業、雑工全般。安心感のある誠実な仕事ぶりで現場を支えます。</p>
+          </div>
+          <div class="pillar-summary">
+            <h3>整体・コンディショニング事業</h3>
+            <p>施術歴12年の経験を活かし、ご自宅や指定場所へ伺う出張ほぐしケアを提供します。</p>
+          </div>
+          <div class="pillar-summary">
+            <h3>インターネット・クリエイティブ事業</h3>
+            <p>LP・ホームページ、チラシ、ショート動画制作まで、個人店や現場目線でわかりやすく形にします。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-dark" id="works">
+      <div class="container">
+        <h2 class="section-heading">制作実績と日々の発信</h2>
+        <p class="section-intro">動画制作・Webアプリ・文章発信まで、自分自身で手を動かしながら運用しているプロジェクトです。制作テイストや雰囲気の参考にご覧ください。</p>
+
+        <div class="works-list">
+          <a href="https://www.youtube.com/@tabioto-song" target="_blank" rel="noopener noreferrer" class="work-item">
+            <div>
+              <div class="work-meta">YouTubeチャンネル</div>
+              <h3>旅の音 Lo-fi Music</h3>
+              <p>自然の情景と心地よい音楽を届けるオリジナルヒーリング・Lo-fi動画チャンネル。企画から映像・音響まで一貫制作。</p>
+            </div>
+            <span class="work-arrow">チャンネルを見る →</span>
+          </a>
+
+          <a href="https://detox-app-gilt.vercel.app" target="_blank" rel="noopener noreferrer" class="work-item">
+            <div>
+              <div class="work-meta">無料Webアプリ</div>
+              <h3>Body Scan セルフチェック</h3>
+              <p>スマホから手軽に今の心身バランスを振り返れる無料診断ツール。整体・コンディショニングの入口として自作・公開。</p>
+            </div>
+            <span class="work-arrow">アプリを試す →</span>
+          </a>
+
+          <a href="https://www.instagram.com/ai_otonayashoku/" target="_blank" rel="noopener noreferrer" class="work-item">
+            <div>
+              <div class="work-meta">Instagramショート動画</div>
+              <h3>夜食レシピ ショート動画運用</h3>
+              <p>スマホで見やすい縦型ショート動画の継続制作・運用実績。お店PRやSNS向け動画のテンプレート設計にも活用。</p>
+            </div>
+            <span class="work-arrow">Instagramを見る →</span>
+          </a>
+
+          <a href="https://note.com/tabinooto_lofi" target="_blank" rel="noopener noreferrer" class="work-item">
+            <div>
+              <div class="work-meta">Note連載</div>
+              <h3>50代のAI実践記</h3>
+              <p>専門知識ゼロからAIチームと共にアプリや動画を形にしていくリアルな記録。現場目線のわかりやすい導入支援が強み。</p>
+            </div>
+            <span class="work-arrow">記事を読む →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-paper" id="profile">
+      <div class="container">
+        <h2 class="section-heading">代表と屋号に込めた想い</h2>
+        <div class="profile-grid">
+          <div class="profile-brand-panel">
+            <svg viewBox="0 0 600 460" fill="none" aria-label="ASUMIRA COMPANY ロゴ">
+              <defs>
+                <linearGradient id="profGold" x1="180" y1="30" x2="420" y2="270" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#F0D99E"/>
+                  <stop offset="50%" stop-color="#D2B06C"/>
+                  <stop offset="100%" stop-color="#A6823F"/>
+                </linearGradient>
+              </defs>
+              <g transform="translate(180, 30)">
+                <polygon points="120,10 218,105 120,200 22,105" stroke="url(#profGold)" stroke-width="2.6" fill="none"/>
+                <polygon points="120,20 208,105 120,190 32,105" stroke="rgba(244,241,234,0.26)" stroke-width="1.1" fill="none"/>
+                <path d="M68 132 L96 74 L120 124 L144 74 L172 132" stroke="#F4F1EA" stroke-width="4.6" stroke-linecap="square" stroke-linejoin="miter"/>
+                <line x1="80" y1="112" x2="104" y2="112" stroke="url(#profGold)" stroke-width="2.8"/>
+                <path d="M120 34 L123 41 L130 44 L123 47 L120 54 L117 47 L110 44 L117 41 Z" fill="#EAD096"/>
+              </g>
+              <text x="300" y="348" text-anchor="middle" font-family="'Zen Kaku Gothic New',sans-serif" font-size="38" font-weight="400" letter-spacing="16" fill="#F4F1EA">ASUMIRA</text>
+              <text x="300" y="386" text-anchor="middle" font-family="'Zen Kaku Gothic New',sans-serif" font-size="14" font-weight="400" letter-spacing="9" fill="#D2B06C">COMPANY</text>
+            </svg>
+            <p class="profile-brand-note">明日（ASU）と未来（MIRA）を大切に、誠実な仕事で人や暮らしを支える屋号です。</p>
+          </div>
+
+          <div class="profile-copy">
+            <p>はじめまして、ASUMIRAカンパニー代表の kawa です。これまで12年間の整体施術の現場と、現在の建設現場での実務、そしてAIを活用したWeb・動画制作の3つを実践してきました。</p>
+            <p>「現場の大変さがわかる」「体の疲れに寄り添える」「難しいデジタルをわかりやすく形にできる」。そのすべてを活かして、出会った方の明日と未来が少し軽やかになるお手伝いをしています。</p>
+            <dl class="profile-details">
+              <dt>屋号</dt>
+              <dd>ASUMIRAカンパニー（アスミラカンパニー）</dd>
+              <dt>代表</dt>
+              <dd>kawa</dd>
+              <dt>主な領域</dt>
+              <dd>建設サポート / 出張整体ほぐし / Web・デザイン・動画制作</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-dark" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <h2 class="section-heading">お気軽にご相談ください</h2>
+            <p class="section-intro">「ちょっと話を聞いてみたい」「こんなことも頼める？」といった段階でも歓迎です。ご用件を選んでボタンを押すと、メール作成画面がそのまま開きます。</p>
+
+            <div class="direct-links">
+              <div class="direct-link-row">
+                <span>メールでの直接連絡</span>
+                <a href="mailto:nubonba@gmail.com">nubonba@gmail.com</a>
+              </div>
+              <div class="direct-link-row">
+                <span>スマホの電話帳に保存</span>
+                <button type="button" id="saveVcardBtn">連絡先をダウンロード（vCard）</button>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-box" id="contactForm">
+            <div class="field-group">
+              <label class="field-label" for="inquiryTopic">ご相談内容</label>
+              <select class="field-select" id="inquiryTopic">
+                <option value="建設サポートについて">建設サポート（手元作業・雑工）について</option>
+                <option value="出張整体ほぐしについて">出張整体ほぐし・コンディショニングについて</option>
+                <option value="Web・デザイン・動画制作について">ホームページ・チラシ・動画制作について</option>
+                <option value="その他のご相談">その他のご相談</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="inquiryMemo">ひとことメモ（任意）</label>
+              <textarea class="field-textarea" id="inquiryMemo" placeholder="ご希望の時期や場所、気になっていることなどをご自由にご記入ください。"></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="width: 100%;">メールで相談を送る</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 ASUMIRA COMPANY. All rights reserved.</p>
+  </footer>
+
+  <div class="mobile-dock" aria-label="クイックアクション">
+    <a href="#contact" class="dock-btn dock-btn-primary">メールで相談</a>
+    <button type="button" class="dock-btn" id="dockVcardBtn">連絡先を保存</button>
+  </div>
+
+  <div class="modal-backdrop" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+    <div class="modal-card">
+      <h2 id="qrModalTitle">このページを共有</h2>
+      <p>スマートフォンで読み取ると、ASUMIRAカンパニーの案内ページが開きます。</p>
+      <div class="qr-frame">
+        <img id="qrModalImg" src="images/qr_asumira.png" alt="ASUMIRAカンパニー公式案内ページのQRコード" />
+      </div>
+      <button type="button" class="modal-close" id="closeQrBtn">閉じる</button>
+    </div>
+  </div>
+
+  <script>
+    const servicesData = {
+      construction: {
+        img: "images/service_construction.jpg",
+        alt: "整頓された建築現場と木材・工具",
+        title: "現場をスムーズに回す、誠実な建設サポート",
+        desc: "手元作業や雑工を中心に、現場の段取り・資材運搬・片付け・各種補助作業まで幅広く対応します。職人さんが本来の作業に集中できる環境づくりを大切にしています。",
+        points: [
+          "手元作業・資材搬入・清掃・片付けなど現場補助全般",
+          "50代ならではの先読みする段取り力と安全な現場対応",
+          "スポットのご依頼から継続的な現場サポートまで相談可能"
+        ],
+        actionText: "建設サポートについて相談する",
+        actionHref: "#contact",
+        external: false
+      },
+      bodycare: {
+        img: "images/service_bodycare.jpg",
+        alt: "静かで温かみのある和モダンなボディケア空間",
+        title: "ご自宅へ伺う、出張整体ほぐしとコンディショニング",
+        desc: "施術歴12年の経験と、解剖学・呼吸・音の知見を活かした出張ボディケアです。移動の負担なく、落ち着いた環境で日々の疲れやこわばりを丁寧にゆるめていきます。",
+        points: [
+          "ご自宅やご指定の場所へ伺う出張スタイル",
+          "施術歴12年の経験を活かした無理のない全身ほぐし",
+          "日常で続けやすいセルフケアや呼吸のコツもご提案"
+        ],
+        actionText: "無料セルフチェック「Body Scan」を試す →",
+        actionHref: "https://detox-app-gilt.vercel.app",
+        external: true
+      },
+      creative: {
+        img: "images/service_creative.jpg",
+        alt: "ノートPCとカメラが並ぶ落ち着いたクリエイティブデスク",
+        title: "現場目線でわかりやすく届ける、Web・デザイン・動画制作",
+        desc: "個人店・整体院・建設会社など、忙しくて発信に手が回らない方向けに、スマホで見やすいLP・名刺QRページ・チラシ・SNS用ショート動画をスピード感をもって制作します。",
+        points: [
+          "名刺裏QRから開くスマホ案内LP・ホームページ制作",
+          "実写素材を活かしたInstagram・YouTubeショート動画制作",
+          "AIチーム活用による手頃な価格と丁寧なヒアリング"
+        ],
+        actionText: "制作のご相談をする",
+        actionHref: "#contact",
+        external: false
+      }
+    };
+
+    const header = document.getElementById("siteHeader");
+    window.addEventListener("scroll", () => {
+      header.classList.toggle("scrolled", window.scrollY > 32);
+    }, { passive: true });
+
+    const tabs = document.querySelectorAll(".service-tab");
+    const serviceImg = document.getElementById("serviceImg");
+    const serviceTitle = document.getElementById("serviceTitle");
+    const serviceDesc = document.getElementById("serviceDesc");
+    const servicePoints = document.getElementById("servicePoints");
+    const serviceAction = document.getElementById("serviceAction");
+
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const key = tab.dataset.service;
+        const data = servicesData[key];
+        if (!data) return;
+
+        tabs.forEach((t) => t.setAttribute("aria-selected", String(t === tab)));
+        serviceImg.src = data.img;
+        serviceImg.alt = data.alt;
+        serviceTitle.textContent = data.title;
+        serviceDesc.textContent = data.desc;
+        servicePoints.innerHTML = data.points.map((p) => `<li>${p}</li>`).join("");
+        serviceAction.textContent = data.actionText;
+        serviceAction.href = data.actionHref;
+        if (data.external) {
+          serviceAction.target = "_blank";
+          serviceAction.rel = "noopener noreferrer";
+        } else {
+          serviceAction.removeAttribute("target");
+          serviceAction.removeAttribute("rel");
+        }
+      });
+    });
+
+    function downloadVCard() {
+      const url = window.location.href;
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:kawa;;;;",
+        "FN:kawa (ASUMIRAカンパニー)",
+        "ORG:ASUMIRAカンパニー",
+        "TITLE:代表",
+        "EMAIL;TYPE=INTERNET:nubonba@gmail.com",
+        `URL:${url}`,
+        "NOTE:建設サポート / 出張整体ほぐし / Web・デザイン・動画制作",
+        "END:VCARD"
+      ].join("\r\n");
+
+      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = "ASUMIRA_kawa.vcf";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(link.href);
+    }
+
+    document.getElementById("saveVcardBtn").addEventListener("click", downloadVCard);
+    document.getElementById("dockVcardBtn").addEventListener("click", downloadVCard);
+
+    document.getElementById("contactForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const topic = document.getElementById("inquiryTopic").value;
+      const memo = document.getElementById("inquiryMemo").value.trim();
+      const subject = encodeURIComponent(`【ASUMIRAお問い合わせ】${topic}`);
+      const bodyText = memo
+        ? `ご相談内容：${topic}\n\n${memo}\n`
+        : `ご相談内容：${topic}\n\n詳細をこちらにご記入ください。\n`;
+      const body = encodeURIComponent(bodyText);
+      window.location.href = `mailto:nubonba@gmail.com?subject=${subject}&body=${body}`;
+    });
+
+    const qrModal = document.getElementById("qrModal");
+    document.getElementById("openQrBtn").addEventListener("click", () => {
+      qrModal.classList.add("open");
+    });
+    document.getElementById("closeQrBtn").addEventListener("click", () => {
+      qrModal.classList.remove("open");
+    });
+    qrModal.addEventListener("click", (e) => {
+      if (e.target === qrModal) qrModal.classList.remove("open");
+    });
+  </script>
+</body>
+</html>
