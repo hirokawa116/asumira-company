@@ -653,8 +653,8 @@
       border-top: 1px solid var(--border-light);
       padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
     }
 
     @media (min-width: 768px) {
@@ -939,13 +939,17 @@
           </div>
 
           <div class="profile-copy">
-            <p>はじめまして、ASUMIRAカンパニー代表の kawa です。これまで12年間の整体施術の現場と、現在の建設現場での実務、そしてAIを活用したWeb・動画制作の3つを実践してきました。</p>
+            <p>はじめまして、ASUMIRAカンパニー代表の川﨑 博文（kawa）です。これまで12年間の整体施術の現場と、現在の建設現場での実務、そしてAIを活用したWeb・動画制作の3つを実践してきました。</p>
             <p>「現場の大変さがわかる」「体の疲れに寄り添える」「難しいデジタルをわかりやすく形にできる」。そのすべてを活かして、出会った方の明日と未来が少し軽やかになるお手伝いをしています。</p>
             <dl class="profile-details">
               <dt>屋号</dt>
               <dd>ASUMIRAカンパニー（アスミラカンパニー）</dd>
               <dt>代表</dt>
-              <dd>kawa</dd>
+              <dd>川﨑 博文（Hirofumi Kawasaki）</dd>
+              <dt>所在地</dt>
+              <dd>〒577-0836 大阪府東大阪市渋川町1-3-15-201</dd>
+              <dt>TEL</dt>
+              <dd><a href="tel:07035478243">070-3547-8243</a></dd>
               <dt>主な領域</dt>
               <dd>建設サポート / 出張整体ほぐし / Web・デザイン・動画制作</dd>
             </dl>
@@ -962,6 +966,10 @@
             <p class="section-intro">「ちょっと話を聞いてみたい」「こんなことも頼める？」といった段階でも歓迎です。ご用件を選んでボタンを押すと、メール作成画面がそのまま開きます。</p>
 
             <div class="direct-links">
+              <div class="direct-link-row">
+                <span>お電話でのご相談</span>
+                <a href="tel:07035478243">070-3547-8243</a>
+              </div>
               <div class="direct-link-row">
                 <span>メールでの直接連絡</span>
                 <a href="mailto:nubonba@gmail.com">nubonba@gmail.com</a>
@@ -999,8 +1007,9 @@
   </footer>
 
   <div class="mobile-dock" aria-label="クイックアクション">
-    <a href="#contact" class="dock-btn dock-btn-primary">メールで相談</a>
-    <button type="button" class="dock-btn" id="dockVcardBtn">連絡先を保存</button>
+    <a href="tel:07035478243" class="dock-btn">電話する</a>
+    <a href="#contact" class="dock-btn dock-btn-primary">メール相談</a>
+    <button type="button" class="dock-btn" id="dockVcardBtn">連絡先保存</button>
   </div>
 
   <div class="modal-backdrop" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
@@ -1101,11 +1110,13 @@
       const vcard = [
         "BEGIN:VCARD",
         "VERSION:3.0",
-        "N:kawa;;;;",
-        "FN:kawa (ASUMIRAカンパニー)",
+        "N:川﨑;博文;;;",
+        "FN:川﨑 博文 (ASUMIRAカンパニー)",
         "ORG:ASUMIRAカンパニー",
         "TITLE:代表",
+        "TEL;TYPE=CELL,VOICE:070-3547-8243",
         "EMAIL;TYPE=INTERNET:nubonba@gmail.com",
+        "ADR;TYPE=WORK:;;渋川町1-3-15-201;東大阪市;大阪府;577-0836;日本",
         `URL:${url}`,
         "NOTE:建設サポート / 出張整体ほぐし / Web・デザイン・動画制作",
         "END:VCARD"
@@ -1114,7 +1125,7 @@
       const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
       const link = document.createElement("a");
       link.href = URL.createObjectURL(blob);
-      link.download = "ASUMIRA_kawa.vcf";
+      link.download = "ASUMIRA_Kawasaki.vcf";
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
